@@ -1,0 +1,12 @@
+<h2>Ваші контакти</h2>
+{{#each this}}
+  <li>
+    <h4>{{firstName}}</h4>
+    <p>{{secondName}}</p>
+    <p>{{userTel}}</p>
+    <p>{{userEmail}}</p>
+
+    <button data-edit-id="{{id}}">Редагувати</button>
+    <button data-id="{{id}}">Видалити контакти</button>
+  </li>
+{{/each}}
